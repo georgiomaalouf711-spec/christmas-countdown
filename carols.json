@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "_help": "Add YouTube links as {\"title\":\"My carol\",\"url\":\"https://www.youtube.com/watch?v=VIDEO_ID\"} or playlists as {\"title\":\"My list\",\"url\":\"https://www.youtube.com/playlist?list=PLAYLIST_ID\"}. Keep commas between items.",
+  "tracks": [
+    {
+      "title": "Hark! The Herald Angels Sing",
+      "artist": "U.S. Army Band",
+      "file": "https://commons.wikimedia.org/wiki/Special:FilePath/U.S._Army_Band_-_Hark%21_The_Herald_Angels_Sing.ogg"
+    },
+    {
+      "title": "Deck the Halls",
+      "artist": "U.S. Air Force Band",
+      "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Deck_the_Halls_%28USAFB_Concert_Band%29.ogg"
+    },
+    {
+      "title": "Jingle Bells (Calm)",
+      "artist": "Kevin MacLeod",
+      "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Jingle_Bells_%28Calm%29_%28Kevin_MacLeod%29_%28ISRC_USUAN1100188%29.oga"
+    },
+    {
+      "title": "O Tannenbaum",
+      "artist": "U.S. Army Band",
+      "file": "https://commons.wikimedia.org/wiki/Special:FilePath/U.S._Army_Band_-_O_Tannenbaum.ogg"
+    },
+    {
+      "title": "Lo, How a Rose E’er Blooming",
+      "artist": "Army Band Chorus",
+      "file": "https://commons.wikimedia.org/wiki/Special:FilePath/U.S._Army_Band_-_Lo_How_a_Rose.ogg"
+    },
+    {
+      "title": "Coventry Carol",
+      "artist": "Army Band Chorus",
+      "file": "https://commons.wikimedia.org/wiki/Special:FilePath/U.S._Army_Band_-_Coventry_Carol.ogg"
+    },
+    {
+      "title": "Gesù Bambino",
+      "artist": "U.S. Army Band",
+      "file": "https://commons.wikimedia.org/wiki/Special:FilePath/U.S._Army_Band_-_Ges%C3%B9_Bambino.ogg"
+    },
+    {
+      "title": "This Endris Night",
+      "artist": "Army Band Chorus",
+      "file": "https://commons.wikimedia.org/wiki/Special:FilePath/U.S._Army_Band_-_This_Endris_Night.ogg"
+    },
+    {
+      "title": "Angels We Have Heard on High",
+      "artist": "Army Band Chorus",
+      "file": "https://commons.wikimedia.org/wiki/Special:FilePath/U.S._Army_Band_-_Angels_We_Have_Heard_on_High.ogg"
+    },
+    {
+      "type": "synth",
+      "title": "Built-in carols",
+      "artist": "Offline synthesiser"
+    }
+  ]
+}
