@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.0
+- New countdown target: New Year's Day (00:00 on Jan 1) with a "Happy New Year!" celebration on Jan 1.
+- New setting: how long the Christmas celebration lasts (end of Dec 25 / Dec 26 / Jan 1). Applies to the Christmas Day and Christmas Eve targets.
+- Milestone banners say "to New Year" when that target is selected.
+
 ## 1.2.0
 - Music: full collection manager (add/rename/reorder/remove, YouTube videos + playlists, audio URLs), shuffle, repeat, mini player, error handling for blocked/removed videos, shared carols.json + personal local collection, export/import.
 - Gift planner replaces the wish list: wrapped gifts appear as presents under the tree.
