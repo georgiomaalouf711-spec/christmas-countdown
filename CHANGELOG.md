@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.1
+- Countdown digits now use lining numerals (11 no longer looks like "I I").
+- Greeting text no longer clipped at the top of the screen.
+
 ## 1.3.0
 - New countdown target: New Year's Day (00:00 on Jan 1) with a "Happy New Year!" celebration on Jan 1.
 - New setting: how long the Christmas celebration lasts (end of Dec 25 / Dec 26 / Jan 1). Applies to the Christmas Day and Christmas Eve targets.
